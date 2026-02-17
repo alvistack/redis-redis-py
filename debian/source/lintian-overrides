@@ -1,0 +1,5 @@
+python-redis source: file-without-copyright-information
+python-redis source: no-debian-changes
+python-redis source: source-contains-prebuilt-windows-binary
+python-redis source: source-is-missing
+python-redis source: source-package-encodes-python-version
