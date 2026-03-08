@@ -1,0 +1,4 @@
+python3-redis: copyright-without-copyright-notice
+python3-redis: initial-upload-closes-no-bugs
+python3-redis: no-manual-page
+python3-redis: zero-byte-file-in-doc-directory
