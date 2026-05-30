@@ -1,0 +1,5 @@
+python-redis (100:8.0.0-1) UNRELEASED; urgency=medium
+
+  * https://github.com/redis/redis-py/releases/tag/v8.0.0
+
+ -- Wong Hoi Sing Edison <hswong3i@pantarei-design.com>  Sat, 30 May 2026 14:38:55 +0800
